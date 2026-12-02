@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "New Tab Search → Google",
+  "version": "1.0",
+  "description": "Sends searches from the Edge new tab page's search box to Google instead of Bing. Leaves the new tab page and normal Bing use alone.",
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": ["*://*.bing.com/*"],
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "ntp_rules", "enabled": true, "path": "rules.json" }]
+  }
+}
